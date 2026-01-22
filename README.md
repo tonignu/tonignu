@@ -1,7 +1,9 @@
 ## Hola 👋
 Me llamo Toni Garcia y soy Administrador de Sistemas Informáticos.
 
-Voy a ir añadiendo mis proyectos en este Github
+Link: https://www.linkedin.com/in/tgarciapeco/
+
+Voy a ir añadiendo mis proyectos en este Github:
 
 <!--
 **tonignu/tonignu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
