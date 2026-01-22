@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hola 👋
+Me llamo Toni Garcia y soy Administrador de Sistemas Informáticos.
+
+Voy a ir añadiendo mis proyectos en este Github
 
 <!--
 **tonignu/tonignu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +17,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+👨‍💻 Portfolio: RutaGlutenFree  
+🧰 Stack: Vue 3, Ionic, Firebase, Node.js  
+📂 App para dispositivos Android. Contiene proyectos privados disponibles bajo solicitud
+
